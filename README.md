@@ -2,7 +2,7 @@
 
 🚀 **Full-Stack Developer | Lifelong Learner | Future-focused Builder**  
 
-I’m a 16-year-old developer who’s obsessed with solving problems, pushing boundaries, and building things that make people stop and say *“Whoa, that’s neat!”*. I dive deep into web technologies, experiment with system design, and chase new challenges in software engineering and AI.  
+I’m a 17-year-old developer who’s obsessed with solving problems, pushing boundaries, and building things that make people stop and say *“Whoa, that’s neat!”*. I dive deep into web technologies, experiment with system design, and chase new challenges in software engineering and AI.  
 
 ---
 
@@ -31,13 +31,7 @@ I’m a 16-year-old developer who’s obsessed with solving problems, pushing bo
 ## ✨ Fun Facts  
 - 🧩 I treat every problem like a puzzle waiting to be solved.  
 - 🎯 I always set new goals right after reaching the old ones.  
-- 🔮 Long-term vision: building future-forward products and contributing to the next generation of developer tools.  
-
----
-
-## 📊 GitHub Stats  
-![Mostafa's GitHub stats](https://github-readme-stats.vercel.app/api?username=Omar-Ahmed85&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-Ahmed85&layout=compact&theme=radical)  
+- 🔮 Long-term vision: building future-forward products and contributing to the next generation of developer tools.   
 
 ---
 
@@ -46,6 +40,3 @@ I’m a 16-year-old developer who’s obsessed with solving problems, pushing bo
 - 💼 [LinkedIn](https://linkedin.com/in/devmostafaahmed)
 - ✉️ Email: _mostafa.ahmed.m.2009@gmail.com_
 
----
-
-⭐ **“I’m not just learning how to code. I’m learning how to build the future.”**
